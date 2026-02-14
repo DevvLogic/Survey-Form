@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Coding Platform Survey Form</title>
+    <meta name="description" content="Coding Platform Survey Form"/>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1 id="title">Coding Platform Survey Form</h1>
+    <p id="description">Thank you for helping us improve the learning experience on our coding platform</p>
+
+    
+    <form id="survey-form" method="post" action="#">
+      
+      <fieldset>
+        <label id="name-label" for="name">Name</label>
+        <input id="name" type="text" placeholder="Enter your name" required />
+
+        <label id="email-label" for="email">Email</label>
+        <input id="email" type="email" placeholder="Enter your email" required />
+
+        <label id="number-label" for="number">Years of Coding Experience (optional)</label>
+        <input id="number" type="number" placeholder="Years of experience" min="0" max="50" />
+      </fieldset>
+
+      <fieldset>
+        <label for="status-dropdown">
+          Which option best describes your coding level?
+          <select id="status-dropdown" name="level">
+            <option value="">Select your level</option>
+            <option value="beginner">Beginner</option>
+            <option value="intermediate">Intermediate</option>
+            <option value="advanced">Advanced</option>
+            <option value="self-taught">Self-taught</option>
+            <option value="student">Student</option>
+          </select>
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Would you recommend this platform to others?</legend>
+
+        <label for="definitely">
+          <input id="definitely" value="definitely" name="recommend" type="radio" class="inline" checked />
+          Definitely
+        </label>
+
+        <label for="maybe">
+          <input id="maybe" value="maybe" name="recommend" type="radio" class="inline" />
+          Maybe
+        </label>
+
+        <label for="not-sure">
+          <input id="not-sure" value="not-sure" name="recommend" type="radio" class="inline" />
+          Not sure
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <label for="subject-dropdown">
+          What is your primary learning focus?
+          <select id="subject-dropdown" name="focus">
+            <option value="">Select an option</option>
+            <option value="frontend">Front-end Development</option>
+            <option value="backend">Back-end Development</option>
+            <option value="fullstack">Full-stack Development</option>
+            <option value="data">Data Science</option>
+          </select>
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>
+          What features would you like to see improved? (check all that apply)
+        </legend>
+
+        <div class="list">
+          <label><input type="checkbox" name="features" value="challenges" />Coding Challenges</label>
+          <label><input type="checkbox" name="features" value="projects" />Project-Based Learning</label>
+          <label><input type="checkbox" name="features" value="community" />Community Support</label>
+          <label><input type="checkbox" name="features" value="resources" />Learning Resources</label>
+          <label><input type="checkbox" name="features" value="feedback" />Code Feedback</label>
+          <label><input type="checkbox" name="features" value="ui" />User Interface</label>
+          <label><input type="checkbox" name="features" value="performance" />Platform Performance</label>
+          <label><input type="checkbox" name="features" value="career" />Career Guidance</label>
+          <label><input type="checkbox" name="features" value="mobile" />Mobile Experience</label>
+          <label><input type="checkbox" name="features" value="support" />Technical Support</label>
+          <label><input type="checkbox" name="features" value="courses" />Additional Courses</label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <label for="suggestions">
+          Any comments or suggestions?
+          <textarea id="suggestions" name="suggestions" rows="5" cols="40"></textarea>
+        </label>
+      </fieldset>
+
+      <input type="submit" id="submit" value="Submit" />
+    </form>
+  </body>
+</html>
+
+
